@@ -3,7 +3,7 @@
 Here are all my deployed sites:
 
 - [Tasker](https://tbdrepos.github.io/tasker/)
-- [ML Dashboard](https://tbdrepos.github.io/ml-dashboard/)
+- [Churn Shield](https://churn-shield-lyart.vercel.app/)
 
 ---
 
